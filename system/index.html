@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru" data-page="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="ЗНАК — креативно-стратегическое бюро для fashion-брендов. Коммуникационный аудит, креативные концепции и дорожная карта.">
+  <title>Дизайн-система — ЗНАК</title>
+  <link rel="preload" href="/znak/assets/cormorant-garamond-semibold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/znak/v4-site.css?v=32af6762e1">
+  <script type="module" src="/znak/v4-site.js?v=13a7346aca"></script>
+
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="masthead edge">
+    <a class="mark" href="/znak/" aria-label="ЗНАК, главная">ЗНАК</a>
+    <nav aria-label="Основная навигация"><a href="/znak/">Главная</a><a href="/znak/about">О бюро</a><a href="/znak/audit">Аудит</a><a href="/znak/contacts">Контакты</a></nav>
+  </header>
+  <main id="content">
+<section class="system-intro grid edge section"><div><p class="kicker">ЗНАК · V4</p><h1>Дизайн-система</h1><p class="lead">Визуальные правила и интерактивные компоненты сайта.</p></div></section>
+<section class="system-row grid edge section"><h2>Палитра</h2><div class="system-content">
+  <div class="palette"><figure><span class="swatch paper"></span><figcaption>Молочный · #F6F5F0</figcaption></figure><figure><span class="swatch ink"></span><figcaption>Тёмный · #171717</figcaption></figure><figure><span class="swatch blue"></span><figcaption>Ультрамарин · #142AC7</figcaption></figure></div>
+  <p>Молочный фон и тёмный набор создают постоянное поле чтения. Синий выделяет логотип, действия и выбранные состояния.</p>
+</div></section>
+<section class="system-row grid edge section"><h2>Типографика</h2><div class="system-content"><p class="specimen">ЗНАК РАСТИ</p><p>Cormorant Garamond Semibold — знак и редакционные заголовки. Inter — навигация, подписи, основной текст и формы.</p><p>Заголовок страницы · 56–148 px. Заголовок раздела · 40–92 px. Основной текст · 16–18 px. Подписи · 14–15 px.</p></div></section>
+<section class="system-row grid edge section"><h2>Сетка и фото</h2><div class="system-content"><div class="system-grid-example" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p>12 колонок на больших экранах, 4 на мобильных. Промежутки 12–26 px, поля 20–78 px. Фотографии заполняют баннеры от края до края. Затемнение под текстом сохраняет контраст. Базовый шаг 8 px. Между заголовком и вводным текстом — 24–32 px, внутри разделов с линией — 32–64 px. Фотографии держат прямой край, а их масштаб и положение задаёт композиция страницы.</p></div></section>
+<section class="system-row grid edge section"><h2>Действия и выбор</h2><div class="system-content" data-switch data-state="0">
+  <div class="button-row"><a class="action " href="/znak/audit">Текстовая ссылка</a><a class="action primary" href="/znak/contacts#brief">Основное действие</a><button type="button" disabled>Недоступно</button></div><div class="picker" role="group" aria-label="Пример переключателя"><button type="button" data-pick="0" aria-pressed="true">Спокойный</button><button type="button" data-pick="1" aria-pressed="false">Акцент</button></div><div class="panel-list" aria-live="polite"><article data-panel="0"><h3>Спокойный</h3><p>Тёмный текст и молочная поверхность поддерживают чтение и фотографии.</p></article><article data-panel="1" hidden><h3>Акцент</h3><p>Ультрамарин отмечает доступное действие, выбранное состояние или смысловую связь.</p></article></div>
+  <p>При наведении меняется контур или цвет ссылки. Нажатие и выбранное состояние отличаются от состояния покоя. При клавиатурном фокусе появляется внешняя рамка.</p>
+</div></section>
+<section class="system-row grid edge section"><h2>Бриф</h2><div class="system-content"><label class="field">Название бренда<input placeholder="Например, СБОЙ"></label><div class="brief-choices"><label class="choice"><input type="checkbox" name="Демонстрация" value="Пример ответа"><span>Пример ответа</span></label></div><progress value="2" max="5" aria-label="Пример прогресса"></progress><p>Вопрос, элементы выбора, прогресс и проверка ответов работают вместе. Название и выбранные ответы влияют на художественную обложку.</p><a class="action " href="/znak/contacts#brief">Открыть бриф</a></div></section>
+<section class="system-row grid edge section"><h2>Движение</h2><div class="system-content">
+  <dl class="motion-list">
+    <div><dt>Типографика</dt><dd>Грани куба меняются в цикле 4,8 с. Слоган статичен в режиме уменьшенного движения. <a href="/znak/">Первый экран</a></dd></div>
+    <div><dt>Фотография</dt><dd>Обложка реагирует на нативную прокрутку. Мозаика раскрывается при входе в экран. <a href="/znak/#intro-title">Мозаика</a></dd></div>
+    <div><dt>Предметы</dt><dd>Предметы сменяются по кругу, пока блок виден. В режиме уменьшенного движения кадр остаётся статичным. <a href="/znak/#reel-title">Предметный монтаж</a></dd></div>
+    <div><dt>Схемы</dt><dd>Этапы аудита последовательно выезжают справа при появлении в экране. Нажатие раскрывает пояснение. Линии в итогах аудита раскрываются слева направо, а заголовки слегка увеличиваются при наведении. <a href="/znak/audit#process">Этапы аудита</a></dd></div>
+    <div><dt>Навигация</dt><dd>Поддерживающие браузеры применяют короткую маску при переходе между страницами. Фотографии в переходах плавно приближаются при наведении и клавиатурном фокусе.</dd></div>
+  </dl>
+</div></section></main>
+  <footer class="footer edge" data-reveal>
+    <a class="footer-word" href="/znak/" aria-label="ЗНАК, на главную"><span aria-hidden="true">ЗНАК</span></a>
+    <div class="footer-meta"><p>Учебный проект НИУ ВШЭ</p><a href="https://t.me/polzayyy">Telegram · @polzayyy</a></div>
+  </footer>
+</body>
+</html>
